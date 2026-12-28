@@ -1,0 +1,23 @@
+from enum import StrEnum
+
+
+class TruthStatus(StrEnum):
+    TRUE = "TRUE"
+    FALSE = "FALSE"
+    UNKNOWN = "UNKNOWN"
+    NOT_APPLICABLE = "NOT_APPLICABLE"
+    NOT_EVALUATED = "NOT_EVALUATED"
+
+
+class OverallVerdict(StrEnum):
+    COMPLIANT = "COMPLIANT"
+    NON_COMPLIANT = "NON_COMPLIANT"
+    INSUFFICIENT_DATA = "INSUFFICIENT_DATA"
+    ERROR = "ERROR"
+
+
+class EvidenceStatus(StrEnum):
+    CONFIRMED = "CONFIRMED"
+    INFERRED = "INFERRED"
+    CONFLICTING = "CONFLICTING"
+    MISSING = "MISSING"

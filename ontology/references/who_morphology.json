@@ -1,0 +1,676 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "WHO classification of tumours: morphology reference",
+    "source": "Табличные материалы классификации WHO, используемые для сверки морфологических кодов",
+    "description": "Перечни морфологических кодов и наименований опухолей по локализациям и классификационным группам"
+  },
+  "entries": [
+    {
+      "site": "OVARY",
+      "group": "Serous tumours",
+      "code": "8441/0",
+      "name": "Serous cystadenoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Serous tumours",
+      "code": "8461/0",
+      "name": "Serous surface papilloma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Serous tumours",
+      "code": "9014/0",
+      "name": "Serous adenofibroma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Serous tumours",
+      "code": "9014/0",
+      "name": "Serous cystadenofibroma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Serous tumours",
+      "code": "8442/1",
+      "name": "Serous borderline tumour NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Serous tumours",
+      "code": "8460/2",
+      "name": "Serous borderline tumour, micropapillary variant"
+    },
+    {
+      "site": "OVARY",
+      "group": "Serous tumours",
+      "code": "8460/2",
+      "name": "Serous carcinoma, non-invasive, low grade"
+    },
+    {
+      "site": "OVARY",
+      "group": "Serous tumours",
+      "code": "8460/3",
+      "name": "Low-grade serous carcinoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Serous tumours",
+      "code": "8461/3",
+      "name": "High-grade serous carcinoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mucinous tumours",
+      "code": "8470/0",
+      "name": "Mucinous cystadenoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mucinous tumours",
+      "code": "9015/0",
+      "name": "Mucinous adenofibroma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mucinous tumours",
+      "code": "8472/1",
+      "name": "Mucinous borderline tumour"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mucinous tumours",
+      "code": "8480/3",
+      "name": "Mucinous adenocarcinoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Endometrioid tumours",
+      "code": "8380/0",
+      "name": "Endometrioid cystadenoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Endometrioid tumours",
+      "code": "8381/0",
+      "name": "Endometrioid adenofibroma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Endometrioid tumours",
+      "code": "8380/1",
+      "name": "Endometrioid tumour, borderline"
+    },
+    {
+      "site": "OVARY",
+      "group": "Endometrioid tumours",
+      "code": "8380/3",
+      "name": "Endometrioid adenocarcinoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Endometrioid tumours",
+      "code": "8382/3",
+      "name": "Seromucinous carcinoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Clear cell tumours",
+      "code": "8443/0",
+      "name": "Clear cell cystadenoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Clear cell tumours",
+      "code": "8313/0",
+      "name": "Clear cell cystadenofibroma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Clear cell tumours",
+      "code": "8313/1",
+      "name": "Clear cell borderline tumour"
+    },
+    {
+      "site": "OVARY",
+      "group": "Clear cell tumours",
+      "code": "8310/3",
+      "name": "Clear cell adenocarcinoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Seromucinous tumours",
+      "code": "8474/0",
+      "name": "Seromucinous cystadenoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Seromucinous tumours",
+      "code": "9014/0",
+      "name": "Seromucinous adenofibroma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Seromucinous tumours",
+      "code": "8474/1",
+      "name": "Seromucinous borderline tumour"
+    },
+    {
+      "site": "OVARY",
+      "group": "Brenner tumours",
+      "code": "9000/0",
+      "name": "Brenner tumour NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Brenner tumours",
+      "code": "9000/1",
+      "name": "Brenner tumour, borderline malignancy"
+    },
+    {
+      "site": "OVARY",
+      "group": "Brenner tumours",
+      "code": "9000/3",
+      "name": "Brenner tumour, malignant"
+    },
+    {
+      "site": "OVARY",
+      "group": "Other carcinomas",
+      "code": "9111/3",
+      "name": "Mesonephric-like adenocarcinoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Other carcinomas",
+      "code": "8020/3",
+      "name": "Carcinoma, undifferentiated, NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Other carcinomas",
+      "code": "8020/3",
+      "name": "Dedifferentiated carcinoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Other carcinomas",
+      "code": "8980/3",
+      "name": "Carcinosarcoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Other carcinomas",
+      "code": "8323/3",
+      "name": "Mixed cell adenocarcinoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mesenchymal tumours",
+      "code": "8931/3",
+      "name": "Endometrioid stromal sarcoma, low grade"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mesenchymal tumours",
+      "code": "8930/3",
+      "name": "Endometrioid stromal sarcoma, high grade"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mesenchymal tumours",
+      "code": "8890/0",
+      "name": "Leiomyoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mesenchymal tumours",
+      "code": "8890/3",
+      "name": "Leiomyosarcoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mesenchymal tumours",
+      "code": "8897/1",
+      "name": "Smooth muscle tumour of uncertain malignant potential"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mesenchymal tumours",
+      "code": "8840/0",
+      "name": "Myxoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mixed epithelial and mesenchymal tumours",
+      "code": "8933/3",
+      "name": "Adenosarcoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8810/0",
+      "name": "Fibroma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8810/1",
+      "name": "Cellular fibroma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8600/0",
+      "name": "Thecoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8601/0",
+      "name": "Thecoma, luteinized"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8602/0",
+      "name": "Sclerosing stromal tumour"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8590/0",
+      "name": "Microcystic stromal tumour"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8590/0",
+      "name": "Signet-ring stromal tumour"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8850/0",
+      "name": "Leydig cell tumour of the ovary NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8670/0",
+      "name": "Steroid cell tumour NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8670/3",
+      "name": "Steroid cell tumour, malignant"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure stromal tumours",
+      "code": "8810/3",
+      "name": "Fibrosarcoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure sex cord tumours",
+      "code": "8620/3",
+      "name": "Adult granulosa cell tumour of ovary"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure sex cord tumours",
+      "code": "8622/1",
+      "name": "Granulosa cell tumour, juvenile"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure sex cord tumours",
+      "code": "8640/1",
+      "name": "Sertoli cell tumour NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Pure sex cord tumours",
+      "code": "8623/1",
+      "name": "Sex cord tumour with annular tubules"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mixed sex cord–stromal tumours",
+      "code": "8631/1",
+      "name": "Sertoli–Leydig cell tumour NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mixed sex cord–stromal tumours",
+      "code": "8631/0",
+      "name": "Sertoli–Leydig cell tumour, well differentiated"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mixed sex cord–stromal tumours",
+      "code": "8631/1",
+      "name": "Sertoli–Leydig cell tumour, moderately differentiated"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mixed sex cord–stromal tumours",
+      "code": "8631/3",
+      "name": "Sertoli–Leydig cell tumour, poorly differentiated"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mixed sex cord–stromal tumours",
+      "code": "8633/1",
+      "name": "Sertoli–Leydig cell tumour, retiform"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mixed sex cord–stromal tumours",
+      "code": "8590/1",
+      "name": "Sex cord tumour NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Mixed sex cord–stromal tumours",
+      "code": "8632/1",
+      "name": "Gynandroblastoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Germ cell tumours",
+      "code": "9080/0",
+      "name": "Teratoma, benign"
+    },
+    {
+      "site": "OVARY",
+      "group": "Germ cell tumours",
+      "code": "9080/3",
+      "name": "Immature teratoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Germ cell tumours",
+      "code": "9060/3",
+      "name": "Dysgerminoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Germ cell tumours",
+      "code": "9071/3",
+      "name": "Yolk sac tumour NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Germ cell tumours",
+      "code": "9070/3",
+      "name": "Embryonal carcinoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Germ cell tumours",
+      "code": "9100/3",
+      "name": "Choriocarcinoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Germ cell tumours",
+      "code": "9085/3",
+      "name": "Mixed germ cell tumour"
+    },
+    {
+      "site": "OVARY",
+      "group": "Monodermal teratomas and somatic-type tumours arising from a dermoid cyst",
+      "code": "9090/0",
+      "name": "Struma ovarii NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Monodermal teratomas and somatic-type tumours arising from a dermoid cyst",
+      "code": "9090/3",
+      "name": "Struma ovarii, malignant"
+    },
+    {
+      "site": "OVARY",
+      "group": "Monodermal teratomas and somatic-type tumours arising from a dermoid cyst",
+      "code": "9091/1",
+      "name": "Strumal carcinoid"
+    },
+    {
+      "site": "OVARY",
+      "group": "Monodermal teratomas and somatic-type tumours arising from a dermoid cyst",
+      "code": "9084/3",
+      "name": "Teratoma with malignant transformation"
+    },
+    {
+      "site": "OVARY",
+      "group": "Monodermal teratomas and somatic-type tumours arising from a dermoid cyst",
+      "code": "9080/0",
+      "name": "Cystic teratoma NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Monodermal teratomas and somatic-type tumours arising from a dermoid cyst",
+      "code": "9084/3",
+      "name": "Teratoma with malignant transformation"
+    },
+    {
+      "site": "OVARY",
+      "group": "Germ cell–sex cord–stromal tumours",
+      "code": "9073/1",
+      "name": "Gonadoblastoma"
+    },
+    {
+      "site": "OVARY",
+      "group": "Germ cell–sex cord–stromal tumours",
+      "code": "8594/1",
+      "name": "Mixed germ cell–sex cord–stromal tumour NOS"
+    },
+    {
+      "site": "OVARY",
+      "group": "Miscellaneous tumours",
+      "code": "9110/0",
+      "name": "Adenoma of rete ovarii"
+    },
+    {
+      "site": "OVARY",
+      "group": "Miscellaneous tumours",
+      "code": "9110/3",
+      "name": "Adenocarcinoma of rete ovarii"
+    },
+    {
+      "site": "OVARY",
+      "group": "Miscellaneous tumours",
+      "code": "9110/1",
+      "name": "Wolfian tumour"
+    },
+    {
+      "site": "OVARY",
+      "group": "Miscellaneous tumours",
+      "code": "8452/1",
+      "name": "Solid pseudopapillary tumour of ovary"
+    },
+    {
+      "site": "OVARY",
+      "group": "Miscellaneous tumours",
+      "code": "8044/3",
+      "name": "Small cell carcinoma, hypercalcaemic type"
+    },
+    {
+      "site": "OVARY",
+      "group": "Miscellaneous tumours",
+      "code": "8960/3",
+      "name": "Wilms tumour"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesothelial tumours",
+      "code": "9054/0",
+      "name": "Adenomatoid tumour NOS"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesothelial tumours",
+      "code": "9052/0",
+      "name": "Well-differentiated papillary mesothelioma, benign"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesothelial tumours",
+      "code": "9050/3",
+      "name": "Mesothelioma, malignant"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesothelial tumours",
+      "code": "9052/3",
+      "name": "Epithelioid mesothelioma, malignant"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesothelial tumours",
+      "code": "9051/3",
+      "name": "Sarcomatoid mesothelioma"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesothelial tumours",
+      "code": "9053/3",
+      "name": "Mesothelioma, biphasic, malignant"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Epithelial tumours (of Müllerian type)",
+      "code": "8442/1",
+      "name": "Serous borderline tumour NOS"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Epithelial tumours (of Müllerian type)",
+      "code": "8460/3",
+      "name": "Low-grade serous carcinoma"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Epithelial tumours (of Müllerian type)",
+      "code": "8461/3",
+      "name": "High-grade serous carcinoma"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesenchymal tumours specific to peritoneum",
+      "code": "8890/1",
+      "name": "Leiomyomatosis, peritonealis disseminata"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesenchymal tumours specific to peritoneum",
+      "code": "8822/1",
+      "name": "Abdominal fibromatosis"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesenchymal tumours specific to peritoneum",
+      "code": "8817/0",
+      "name": "Calcifying fibrous tumour"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesenchymal tumours specific to peritoneum",
+      "code": "8936/3",
+      "name": "Gastrointestinal stromal tumour"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesenchymal tumours specific to peritoneum",
+      "code": "8815/1",
+      "name": "Solitary fibrous tumour NOS"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesenchymal tumours specific to peritoneum",
+      "code": "8815/3",
+      "name": "Solitary fibrous tumour, malignant"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesenchymal tumours specific to peritoneum",
+      "code": "8931/3",
+      "name": "Endometrioid stromal sarcoma, low grade"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesenchymal tumours specific to peritoneum",
+      "code": "8930/3",
+      "name": "Endometrioid stromal sarcoma, high grade"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Mesenchymal tumours specific to peritoneum",
+      "code": "8806/3",
+      "name": "Desmoplastic small round cell tumour"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Tumour-like lesions",
+      "code": "9055/0",
+      "name": "Mesothelial hyperplasia"
+    },
+    {
+      "site": "PERITONEUM",
+      "group": "Metastases to the peritoneum",
+      "code": "8480/6",
+      "name": "Pseudomyxoma peritonei"
+    },
+    {
+      "site": "FALLOPIAN_TUBE",
+      "group": "Epithelial tumours",
+      "code": "9014/0",
+      "name": "Serous adenofibroma NOS"
+    },
+    {
+      "site": "FALLOPIAN_TUBE",
+      "group": "Epithelial tumours",
+      "code": "8442/1",
+      "name": "Serous borderline tumour NOS"
+    },
+    {
+      "site": "FALLOPIAN_TUBE",
+      "group": "Epithelial tumours",
+      "code": "8461/3",
+      "name": "High-grade serous carcinoma"
+    },
+    {
+      "site": "FALLOPIAN_TUBE",
+      "group": "Epithelial tumours",
+      "code": "8380/3",
+      "name": "Endometrioid adenocarcinoma NOS"
+    },
+    {
+      "site": "FALLOPIAN_TUBE",
+      "group": "Epithelial tumours",
+      "code": "8980/3",
+      "name": "Carcinosarcoma NOS"
+    },
+    {
+      "site": "FALLOPIAN_TUBE",
+      "group": "Mixed epithelial and mesenchymal tumours",
+      "code": "8933/3",
+      "name": "Adenosarcoma"
+    },
+    {
+      "site": "FALLOPIAN_TUBE",
+      "group": "Germ cell tumours",
+      "code": "9080/0",
+      "name": "Mature teratoma NOS"
+    },
+    {
+      "site": "FALLOPIAN_TUBE",
+      "group": "Germ cell tumours",
+      "code": "9080/3",
+      "name": "Immature teratoma NOS"
+    }
+  ]
+}

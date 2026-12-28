@@ -1,0 +1,50 @@
+# Local environment configuration
+.env
+.env.*
+!.env.example
+
+# Python environments, bytecode, caches and build outputs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Local input files and generated output
+# Keep directory placeholders only.
+data/*
+!data/.gitkeep
+!data/prr/
+data/prr/*
+!data/prr/.gitkeep
+output/*
+!output/.gitkeep
+!output/patients/
+output/patients/*
+!output/patients/.gitkeep
+reports/*
+!reports/.gitkeep
+!reports/patients/
+reports/patients/*
+!reports/patients/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating systems and editors
+.DS_Store
+.idea/
+.vscode/
+
+# macOS archive metadata
+__MACOSX/
+._*
